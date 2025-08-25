@@ -22,7 +22,7 @@ class CustomerController extends Controller
 
     public function store(Request $request)
     {
-    //   echo "<pre>";
+  
     //   print_r($request->all());
 
       $customer = new Customer;
